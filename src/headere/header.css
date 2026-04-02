@@ -1,0 +1,67 @@
+.playwrite-dk-uloopet-guides-regular {
+    font-family: "Playwrite DK Uloopet Guides", cursive;
+    font-weight: 500;
+    font-style: normal;
+}
+.ko{
+    color: red;
+}
+.pl{
+    color: green;
+    font-size: 80px;
+    margin:-20px 0 -20px;
+    background-color: aquamarine;
+    display: inline;
+
+}
+.btn{
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+    padding: 5px 20px;
+    font-size: 25px;
+}
+nav{
+    display: grid;
+    /* justify-content: space-between; */
+    /* align-items: center; */
+    grid-template-columns: 2fr 1fr;
+    background-color: #3b141c;
+    padding: 10px 20px;
+    margin: -8px;
+    max-height: 60px;
+    border-bottom: #f3961c solid 3px;
+    /* box-shadow: 2px 2px 5px rgba(0, 100, 255, 0.5); */
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+li{
+    font-size: 20px;
+    color:#fff;
+    padding: 5px 10px;
+    border-radius: 10px;
+    /* transition: background-color 0.3s, color 0.3s; */
+    cursor: pointer;
+}
+li:hover{
+    background-color: #f3961c;
+    color: #fff;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px;
+    color:#f3961c;
+    /* font-family: 'Arial', sans-serif; */
+    font-family: "Playwrite DK Uloopet Guides", cursive;
+    font-size: 50px;
+    margin: -33px 0px;
+}
+a{
+    color: inherit;
+    text-decoration: underline;
+}
